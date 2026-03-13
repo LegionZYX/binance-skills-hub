@@ -1,0 +1,21 @@
+# Ignore configuration files with sensitive data
+config.json
+*.config
+.env
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Ignore virtual environments
+venv/
+env/
+.env.local
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
